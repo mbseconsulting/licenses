@@ -1,3 +1,0 @@
-# GitHub Pages publishes only the README, as the home page, and software/.
-exclude:
-  - CLAUDE.md

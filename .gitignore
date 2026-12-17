@@ -38,6 +38,7 @@ out/
 
 # Editors and tooling
 .claude/settings.local.json
+CLAUDE.local.md
 
 # Logs and temporary files
 *.log
