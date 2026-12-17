@@ -30,6 +30,6 @@ artifacts carry that licence in their own repositories.
 
 ## Contact
 
-Questions about licensing: [philippe.meurant@mbseconsulting.com](mailto:philippe.meurant@mbseconsulting.com)
+Questions about licensing: [contact@mbseconsulting.com](mailto:contact@mbseconsulting.com)
 
 © 2026 MBSE Consulting P.C. — Karaiskaki 28, 10554 Athens, Greece
