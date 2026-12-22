@@ -1,0 +1,502 @@
+                 MBSE CONSULTING GENERAL TERMS AND CONDITIONS
+                          Version 2.0, December 2026
+
+               https://licenses.mbseconsulting.com/terms/2.0.txt
+
+
+1. General Information.
+
+   1.1 The contract governing the provision of services between the customer
+   and MBSE Consulting (the "Contract") is formed when the customer signs or
+   accepts in writing MBSE Consulting's proposal, quote or statement of work
+   or, failing this, upon MBSE Consulting's express acceptance of the order
+   placed by the customer.
+
+   1.2 Any MBSE Consulting technical and commercial proposal signed by the
+   customer and/or any order placed by the customer implies full and unreserved
+   acceptance of these General Terms and Conditions, which exclusively govern
+   the services provided by MBSE Consulting. The customer's own general terms
+   and conditions, including any purchasing terms, are expressly excluded,
+   unless expressly accepted in writing by MBSE Consulting.
+
+   1.3 The Contract consists of the following documents, in decreasing order of
+   precedence:
+
+      1. The MBSE Consulting proposal, quote or statement of work, including
+         the specific terms it states;
+      2. The MBSE Consulting licences that the quote cites, for the material
+         each governs;
+      3. These General Terms and Conditions;
+      4. The order placed by the customer.
+
+   In the event of any contradiction between these documents, the
+   higher-ranking document shall prevail.
+
+   1.4 The Contract may only be modified by a written amendment signed by the
+   duly authorized representatives of MBSE Consulting and the customer.
+
+   1.5 MBSE Consulting may assign or transfer the rights and obligations
+   arising from a Contract to a third party without requiring the customer's
+   prior authorization, including, without limitation, for the assignment of
+   receivables, factoring, securitization, or any financing-related operation.
+
+   1.6 MBSE Consulting may subcontract all or part of the services covered by
+   the Contract. In such case, MBSE Consulting shall remain responsible for
+   compliance with the subcontracted obligations.
+
+
+2. Scope of Services.
+
+   2.1 MBSE Consulting provides consulting, engineering, training, framework
+   development, tooling, coaching, analysis, documentation, and related
+   professional services as described in the Contract. Clause 20 applies in
+   addition where the Contract covers training.
+
+   2.2 Unless expressly stated otherwise in the Contract, MBSE Consulting is
+   bound by an obligation of means and not by an obligation of result. MBSE
+   Consulting does not guarantee that a specific business, operational,
+   certification, or technical outcome will be achieved by the customer.
+
+   2.3 Any service, deliverable, activity, workshop, meeting, travel, support,
+   or assistance not expressly included in the Contract shall be considered
+   outside scope and may be subject to additional fees and schedule adjustment.
+
+
+3. Prices.
+
+   3.1 All prices are stated exclusive of taxes. Any applicable taxes, duties,
+   levies, withholding taxes, or similar charges shall be borne by the
+   customer.
+
+   3.2 Unless otherwise stated in the Contract, all prices are expressed in
+   euros and do not include travel, transport, accommodation, subsistence, or
+   any other out-of-pocket expenses required for the performance of the
+   services.
+
+   3.3 Where pricing is based on estimated effort, assumptions, volumes, or
+   customer dependencies, such pricing is valid only within those assumptions.
+   Any material deviation may result in a revised commercial proposal.
+
+
+4. Terms of Payment.
+
+   4.1 Invoicing shall be carried out in accordance with the terms of the
+   Contract.
+
+   4.2 Invoices are payable within thirty (30) days from the invoice date, even
+   if the performance of the Contract gives rise to any claim or dispute.
+
+   4.3 Any amount not paid by the due date shall automatically bear
+   late-payment interest at the rate applied by the European Central Bank to
+   its most recent refinancing operation, increased by ten (10) percentage
+   points, together with a fixed indemnity of forty (40) euros for recovery
+   costs, without prejudice to MBSE Consulting's right to claim additional
+   recovery costs where legally permitted.
+
+   4.4 Failure to pay by the due date may, without prior formal notice, result
+   in the immediate suspension of ongoing services and the postponement of the
+   implementation schedule by MBSE Consulting for a period at least equal to
+   the payment delay. In such case, MBSE Consulting may also terminate the
+   Contract with immediate effect, without prejudice to any claim for damages.
+
+   4.5 In the event of a deterioration in the customer's financial situation,
+   including insolvency risk, incapacity, liquidation, restructuring, sale or
+   pledge of business assets, or failure to perform obligations under this or
+   any previous contract, MBSE Consulting reserves the right, even after
+   partial performance, to require advance payment, adequate guarantees, or
+   immediate payment of outstanding invoices, or to terminate the Contract with
+   immediate effect.
+
+   4.6 No set-off, deduction, withholding, or suspension of payment may be made
+   by the customer unless expressly agreed in writing by MBSE Consulting or
+   required by mandatory law.
+
+
+5. Performance, Deadlines, and Delivery of Deliverables.
+
+   5.1 MBSE Consulting shall take all necessary steps to comply with deadlines
+   agreed with the customer. Such deadlines are indicative only and any delay
+   shall not give rise to any deduction, compensation, penalty, or damages
+   unless expressly provided otherwise in the Contract.
+
+   5.2 Unless otherwise specified in the Contract, services are performed and
+   delivered through deliverables, including for example reports,
+   specifications, models, analyses, software scripts, presentations, training
+   materials, meeting minutes, recommendations, or any other outputs defined in
+   the technical and financial proposal.
+
+   5.3 Delivery may be made electronically, including by email, secure link,
+   repository, collaborative platform, model repository, or tool environment,
+   and/or during meetings or workshops, as applicable.
+
+   5.4 Partial delivery shall be permitted where appropriate to the nature of
+   the services.
+
+   5.5 The customer shall provide in due time all information, access,
+   approvals, decisions, documentation, cooperation, and resources reasonably
+   required for the performance of the services, including access to tools,
+   systems, premises, stakeholders, and data where relevant.
+
+   5.6 Any delay, omission, dependency failure, or lack of cooperation by the
+   customer or by third parties under the customer's control may result in an
+   extension of deadlines, rescheduling of activities, additional costs, or a
+   revision of scope.
+
+
+6. Acceptance of Deliverables.
+
+   6.1 Where the Contract provides for an acceptance process, acceptance shall
+   be performed in accordance with the terms of the Contract.
+
+   6.2 In the absence of specific acceptance provisions, the customer shall
+   notify any justified non-conformity in writing within ten (10) working days
+   from delivery of the relevant deliverable.
+
+   6.3 Such notice shall precisely describe the alleged non-conformity and its
+   contractual basis.
+
+   6.4 Failing such notice within the above period, the deliverable shall be
+   deemed accepted.
+
+   6.5 A deliverable shall also be deemed accepted if the customer uses it,
+   circulates it, relies on it operationally, requests continuation of
+   subsequent activities based on it, or fails to provide timely review
+   feedback.
+
+
+7. Claims Regarding Services and Deliverables.
+
+   7.1 The customer shall inspect the deliverables upon delivery, including
+   verification of their compliance with the Contract in terms of scope,
+   format, content, and agreed requirements.
+
+   7.2 Any claim must be submitted to MBSE Consulting in writing within ten
+   (10) working days from delivery of the deliverable concerned. No subsequent
+   claim shall be accepted for that deliverable.
+
+   7.3 In the event of a justified claim duly notified within the above period,
+   MBSE Consulting's obligation shall be limited to correcting the
+   non-conforming part of the services or deliverable within a reasonable time
+   and at no additional cost, provided that the non-conformity is attributable
+   solely to MBSE Consulting and not to customer instructions, customer inputs,
+   third-party tools, or third-party constraints.
+
+   7.4 The remedies set out in this clause are the customer's sole and
+   exclusive remedies in respect of non-conforming services or deliverables.
+
+
+8. Change Control.
+
+   8.1 Any request by the customer to modify the scope, assumptions,
+   deliverables, staffing, planning, workshop cadence, review cycle, tooling
+   perimeter, interfaces, or expected outcomes of the services may be treated
+   by MBSE Consulting as a change request.
+
+   8.2 MBSE Consulting may assess the impact of the requested change on fees,
+   schedule, scope, risks, and resource allocation, and may suspend
+   implementation of the requested change until the parties agree in writing on
+   its consequences.
+
+   8.3 MBSE Consulting shall not be required to perform any changed or
+   additional services without written agreement on the corresponding
+   commercial and operational conditions.
+
+
+9. Intellectual Property.
+
+   9.1 Each party retains ownership of its pre-existing materials, know-how,
+   methods, templates, frameworks, tools, software, models, libraries, scripts,
+   processes, training materials, inventions, and intellectual property rights.
+
+   9.2 Unless expressly agreed otherwise in writing, MBSE Consulting retains
+   all intellectual property rights in and to its methodologies, know-how,
+   generic frameworks, reusable assets, libraries, templates, training content,
+   software components, utilities, automations, scripts, and tools, including
+   where such items are used, adapted, configured, or further developed in the
+   course of the services. This Clause 9.2 does not apply to the Modifications
+   and Client Models that the MBSE Consulting Software License attributes to
+   the customer.
+
+   9.3 Licences. Each deliverable is governed by the MBSE Consulting licence
+   that the quote cites for it, published at licenses.mbseconsulting.com: the
+   Software License for software, models, frameworks, their documentation and
+   consulting documents; the Training, eLearning, Tailoring and SCORM Licenses
+   for training content. Training content is not Licensed Material under the
+   Software License. For the material it governs, each licence prevails over
+   this Clause 9, and nothing in these General Terms and Conditions restricts a
+   right that a licence grants. The customer retains ownership of the
+   information it supplies and of the models, data and documents it creates;
+   where a deliverable or an adapted training contains customer information,
+   that information remains Confidential Information of the customer.
+
+   9.4 Except as the applicable licence permits, and unless expressly agreed
+   otherwise in writing, the customer shall not reproduce, commercialize,
+   distribute to third parties, license, reverse engineer, adapt for resale, or
+   create derivative commercial offerings from MBSE Consulting's deliverables,
+   methods, or reusable assets.
+
+   9.5 MBSE Consulting shall remain free to reuse, retain, develop, and exploit
+   for any purpose its general knowledge, skills, experience, concepts,
+   methods, and know-how acquired or developed in the course of performing the
+   Contract, provided that no customer confidential information is disclosed.
+
+   9.6 Any open-source, third-party, client-owned, or third-party-licensed
+   components used in the services shall remain subject to their respective
+   license terms.
+
+
+10. Confidentiality.
+
+   10.1 Each party undertakes to keep confidential all non-public technical,
+   commercial, financial, organizational, legal, or operational information
+   received from the other party in connection with the Contract and identified
+   as confidential or which should reasonably be understood as confidential by
+   its nature or context.
+
+   10.2 Each party shall use such confidential information only for the
+   purposes of performing or receiving the services under the Contract.
+
+   10.3 The receiving party may disclose confidential information only to its
+   employees, affiliates, subcontractors, advisers, and representatives who
+   have a need to know for the purposes of the Contract and who are bound by
+   confidentiality obligations at least equivalent to those herein.
+
+   10.4 The confidentiality obligations shall not apply to information that the
+   receiving party can demonstrate:
+
+      1. was lawfully known to it before disclosure;
+      2. was lawfully obtained from a third party without confidentiality
+         obligation;
+      3. was already public or becomes public without breach of the Contract;
+         or
+      4. was independently developed without use of the disclosing party's
+         confidential information.
+
+   10.5 Where disclosure is required by law, regulation, court order, or
+   competent authority, the receiving party may disclose only the strictly
+   necessary portion and shall, where legally permitted, inform the disclosing
+   party beforehand.
+
+   10.6 Upon termination of the Contract and upon written request, each party
+   shall return or destroy the other party's confidential information, except
+   where retention is required by law, internal compliance rules, backup
+   policies, or legitimate evidentiary purposes.
+
+   10.7 These confidentiality obligations shall survive for five (5) years from
+   the end of the Contract, unless a separate non-disclosure agreement provides
+   for a longer period.
+
+   10.8 The licence that the quote cites for a deliverable governs the
+   confidentiality of that deliverable.
+
+
+11. Data Protection.
+
+   11.1 Each party shall comply with the data protection laws and regulations
+   applicable to it in connection with the performance of the Contract.
+
+   11.2 To the extent MBSE Consulting processes personal data on behalf of the
+   customer as a processor, the parties shall enter into a separate data
+   processing agreement where required by applicable law.
+
+   11.3 Unless otherwise expressly agreed, the services are not intended to
+   involve the large-scale processing of personal data, special categories of
+   personal data, or regulated personal data environments.
+
+
+12. Warranty.
+
+   12.1 MBSE Consulting warrants that the services covered by the Contract
+   shall be performed by competent personnel in accordance with generally
+   accepted professional practices.
+
+   12.2 Except as expressly stated in the Contract, all services and
+   deliverables are provided "as is" and "as available".
+
+   12.3 No other warranty of any kind, whether express, oral, implied,
+   statutory, or otherwise, including any warranty of merchantability, fitness
+   for a particular purpose, non-infringement, uninterrupted operation, or
+   error-free performance, shall apply.
+
+   12.4 MBSE Consulting does not warrant that the deliverables will operate in
+   all environments, remain compatible with third-party tools, or satisfy
+   future regulatory, certification, or customer-internal requirements unless
+   expressly provided in the Contract.
+
+
+13. Liability.
+
+   13.1 Except where otherwise required by law, the total aggregate liability
+   of MBSE Consulting for all claims, losses, damages, and causes of action
+   arising out of or in connection with the Contract shall in no event exceed
+   the lower of the following two amounts:
+
+      1. the amount of the price, excluding taxes, actually paid by the
+         customer under the Contract;
+      2. twenty thousand (20,000) euros.
+
+   13.2 MBSE Consulting shall in no event be liable, regardless of the legal
+   basis, for any indirect, incidental, consequential, exemplary, punitive, or
+   non-material damages, including without limitation moral prejudice,
+   financial or commercial loss, operating loss, loss of profit, loss of
+   turnover, loss of revenue, loss of data, loss of clientele, loss of
+   opportunity, or third-party claims against the customer.
+
+   13.3 MBSE Consulting shall not be liable for any failure, delay, defect,
+   incompatibility, or loss resulting from:
+
+      1. customer instructions or decisions;
+      2. incomplete, inaccurate, or late customer inputs;
+      3. third-party tools, platforms, licenses, environments, or software;
+      4. actions or omissions of the customer, its contractors, or its other
+         suppliers;
+      5. use of deliverables outside the agreed scope;
+      6. modification of deliverables by persons other than MBSE Consulting.
+
+   13.4 Nothing in these General Terms and Conditions excludes or limits
+   liability where such exclusion or limitation is prohibited by mandatory law.
+
+
+14. Non-Solicitation.
+
+   14.1 Unless otherwise agreed in writing, the customer shall not, directly or
+   indirectly, solicit, recruit, hire, or engage any employee, contractor, or
+   key collaborator of MBSE Consulting who was involved in the performance of
+   the Contract.
+
+   14.2 This non-solicitation obligation shall apply throughout the entire
+   duration of the Contract and for twelve (12) months thereafter.
+
+   14.3 In the event of breach of this clause, the customer shall automatically
+   owe MBSE Consulting liquidated damages of one hundred thousand (100,000)
+   euros per person concerned, without prejudice to MBSE Consulting's right to
+   claim higher damages where legally permitted.
+
+
+15. Suspension and Termination.
+
+   15.1 MBSE Consulting may suspend all or part of the services with immediate
+   effect where:
+
+      - the customer fails to pay any invoice when due;
+      - the customer fails to provide required cooperation, access, or
+        decisions;
+      - the continuation of the services would expose MBSE Consulting to legal,
+        regulatory, cybersecurity, ethical, or safety risk; or
+      - the customer commits a material breach of the Contract.
+
+   15.2 Either party may terminate the Contract for material breach by the
+   other party if such breach is not remedied within fifteen (15) days from
+   written notice, unless a different cure period is provided in the Contract.
+
+   15.3 MBSE Consulting may terminate the Contract immediately in the event of
+   insolvency, liquidation, cessation of business, or serious payment risk
+   affecting the customer.
+
+   15.4 Upon termination for any reason:
+
+      - all amounts due for services performed and expenses incurred up to the
+        termination date shall become immediately payable;
+      - work in progress may be invoiced on a pro rata basis;
+      - the rights that each MBSE Consulting licence grants arise on full
+        payment and continue as that licence states.
+
+   15.5 Clauses which by their nature are intended to survive termination shall
+   remain in force, including confidentiality, intellectual property,
+   liability, payment, governing law, and dispute resolution provisions.
+
+
+16. Force Majeure.
+
+   16.1 Neither party shall be liable for failure or delay in performing its
+   obligations, other than payment obligations, to the extent such failure or
+   delay results from an event beyond its reasonable control, including natural
+   disaster, epidemic, war, terrorism, cyberattack, labor dispute, governmental
+   action, utility failure, transportation disruption, or failure of
+   telecommunications or cloud infrastructure.
+
+   16.2 The affected party shall inform the other party as soon as reasonably
+   practicable and shall use reasonable efforts to mitigate the effects of the
+   force majeure event.
+
+   16.3 If the force majeure event continues for more than sixty (60) days,
+   either party may terminate the affected part of the Contract by written
+   notice without liability, save for amounts accrued prior to termination.
+
+
+17. Reference Rights.
+
+   17.1 Unless expressly prohibited in writing by the customer, MBSE Consulting
+   may mention the customer's name and logo in its client reference list and in
+   general business presentations solely for factual reference purposes.
+
+   17.2 MBSE Consulting shall not disclose confidential project details without
+   the customer's prior written consent.
+
+
+18. Governing Law and Jurisdiction.
+
+   18.1 These General Terms and Conditions and any Contract incorporating them
+   shall be governed by and construed in accordance with the laws of Greece,
+   excluding its conflict of laws rules.
+
+   18.2 Any dispute arising out of or in connection with the Contract shall
+   fall within the exclusive jurisdiction of the competent courts of Athens,
+   Greece, unless mandatory law provides otherwise.
+
+
+19. Miscellaneous.
+
+   19.1 If any provision of these General Terms and Conditions is held to be
+   invalid or unenforceable, the remaining provisions shall remain in full
+   force and effect.
+
+   19.2 The failure of either party to enforce any provision shall not
+   constitute a waiver of that provision or of any other provision.
+
+   19.3 Nothing in the Contract shall be construed as creating a partnership,
+   joint venture, agency, employment relationship, or exclusivity arrangement
+   between the parties.
+
+   19.4 Notices under the Contract shall be made in writing and sent by email,
+   courier, or any other written means allowing proof of transmission.
+
+   19.5 These General Terms and Conditions are drafted in English. If
+   translated, the English version shall prevail unless otherwise expressly
+   agreed in writing.
+
+   19.6 MBSE Consulting publishes each version of these General Terms and
+   Conditions at a stable address. A Contract remains governed by the version
+   that its proposal, quote or statement of work cites.
+
+
+20. Training Services.
+
+   20.1 Scope. This Clause applies where the Contract covers training, whether
+   on site, remote, eLearning, SCORM or tailored. The quote describes the
+   training and its price per seat, per token or per package.
+
+   20.2 Cancellation and rescheduling. The customer cancels or reschedules a
+   session in writing at least fourteen (14) days before its date. A
+   cancellation made within fourteen (14) days of the session incurs a fee of
+   fifty percent (50%) of the training fee. A rescheduling depends on
+   availability.
+
+   20.3 Customer responsibilities. The customer provides an appropriate venue
+   where applicable, the necessary equipment, and internet access for remote or
+   hybrid training. The customer ensures that participants meet the
+   prerequisites that the training description states.
+
+   20.4 Dassault Systemes Education licences. Where the quote includes them,
+   MBSE Consulting provides Education licences through its Dassault Systemes
+   License Server, for the duration that the quote states and by default one
+   (1) month from acceptance of the quote. The Dassault Systemes agreement that
+   applies to Education licences governs them, in the version that the quote
+   names and links. Education licences serve the training exercises only: the
+   customer shall not use them for any project, production or commercial work,
+   nor remove any watermark they apply.
+
+   20.5 Training content. The Training, eLearning, Tailoring or SCORM License
+   that the quote cites governs the training materials and eLearning content.
+
+   END OF GENERAL TERMS AND CONDITIONS
